@@ -2,10 +2,6 @@
 
 An autonomous agent that scans your GitHub repositories, reads code structure and commits, and auto-generates a beautiful visual README with architecture diagrams, tech stack badges, and weekly build summaries.
 
-## Demo
-
-Watch the agent transform a messy repo into a visual portfolio: [Link to your Reel]
-
 ## Features
 
 - **Repo crawler**: Fetches repo structure, README, and recent commits via GitHub API
