@@ -49,15 +49,6 @@ demo/
 tests/
   test_agent.py
 ```
-
-## Instagram Content Plan
-
-- **Reel**: "Messy repo → Beautiful visual README in 60 seconds"
-- **Carousel**: Before/after: code files → architecture diagram → visual README
-- **Story**: "My GitHub portfolio just got a glow-up"
-
-Follow: @yourhandle
-
 ## License
 
 MIT
