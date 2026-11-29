@@ -1,0 +1,6 @@
+Summarize what this code file does in 2-3 sentences.
+
+Focus on:
+- Main purpose of the file
+- Key functions or classes
+- How it fits into the overall project

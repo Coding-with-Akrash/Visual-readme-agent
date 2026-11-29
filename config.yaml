@@ -1,0 +1,24 @@
+agent:
+  model: gpt-4o-mini
+  temperature: 0.5
+  max_iterations: 10
+
+tools:
+  repo_crawler:
+    enabled: true
+    max_files: 20
+    max_commits: 10
+  code_summarizer:
+    enabled: true
+  diagram_generator:
+    enabled: true
+    diagram_type: mermaid
+  readme_composer:
+    enabled: true
+    include_badges: true
+  deploy_trigger:
+    enabled: false
+
+github:
+  base_url: https://api.github.com
+  per_page: 30

@@ -1,0 +1,8 @@
+Create a Mermaid.js flowchart diagram showing the architecture of this project.
+
+Requirements:
+- Use graph TD direction
+- Each file is a node
+- Show data flow between files
+- Proper Mermaid syntax
+- Max 12 nodes
